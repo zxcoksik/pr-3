@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Визит — ОБЖИГ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="visit">
+
+  <header class="header">
+    <div class="wrap">
+      <nav class="nav">
+        <a href="index.html" class="logo"><span class="logo-mark">◉</span> ОБЖИГ</a>
+        <ul class="nav-links">
+          <li><a href="index.html" data-page="home">Главная</a></li>
+          <li><a href="menu.html" data-page="menu">Меню</a></li>
+          <li><a href="about.html" data-page="about">О нас</a></li>
+          <li><a href="visit.html" data-page="visit">Визит</a></li>
+        </ul>
+        <button class="burger" aria-label="Меню" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="mono">visit · moscow</p>
+        <h1>Как нас найти</h1>
+        <p>Мастерская и кофейня в одном месте — приходите на кофе или за зерном</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="visit-grid">
+          <div class="info-box">
+            <h3>Мастерская на Патриарших</h3>
+            <p><strong>Москва, Большой Патриарший пер., 8</strong></p>
+            <p class="mono">пн–вс 08:00–22:00</p>
+            <p>Здесь обжариваем и наливаем. Можно посмотреть на барабан, попробовать cupping и купить зерно с собой.</p>
+            <p style="margin-top:16px"><a href="mailto:hello@obzhig.coffee" class="mono" style="color:var(--gold)">hello@obzhig.coffee</a></p>
+          </div>
+          <div class="map-placeholder">
+            <p class="mono">moscow · patriarshiye · 55.76° N</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft" id="subscribe">
+      <div class="wrap wrap--narrow">
+        <div class="section-head section-head--center">
+          <p class="mono">new batch alert</p>
+          <h2>Новые партии</h2>
+          <p>Раз в две недели — новый лот. Подписчики узнают первыми и получают скидку 10% на первую пачку.</p>
+        </div>
+        <form class="form" id="subscribe-form">
+          <div class="form-row">
+            <input type="email" placeholder="your@email.com" required autocomplete="email">
+            <button type="submit" class="btn btn--primary">Подписаться</button>
+          </div>
+          <p class="form-msg" id="form-msg"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo"><span class="logo-mark">◉</span> ОБЖИГ</a>
+          <p class="mono">обжарочная мастерская · est. 2019</p>
+        </div>
+        <div class="footer-col">
+          <h4>Страницы</h4>
+          <a href="menu.html">Меню</a>
+          <a href="about.html">О нас</a>
+          <a href="visit.html">Визит</a>
+        </div>
+        <div class="footer-col">
+          <h4>Контакты</h4>
+          <a href="mailto:hello@obzhig.coffee">hello@obzhig.coffee</a>
+          <a href="visit.html">Патриаршие, 8</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="mono">© 2026 ОБЖИГ</p>
+        <p>Москва · specialty coffee</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

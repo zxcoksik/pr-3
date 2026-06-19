@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Меню — ОБЖИГ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="menu">
+
+  <header class="header">
+    <div class="wrap">
+      <nav class="nav">
+        <a href="index.html" class="logo"><span class="logo-mark">◉</span> ОБЖИГ</a>
+        <ul class="nav-links">
+          <li><a href="index.html" data-page="home">Главная</a></li>
+          <li><a href="menu.html" data-page="menu">Меню</a></li>
+          <li><a href="about.html" data-page="about">О нас</a></li>
+          <li><a href="visit.html" data-page="visit">Визит</a></li>
+        </ul>
+        <button class="burger" aria-label="Меню" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="mono">menu · batch №047</p>
+        <h1>Меню</h1>
+        <p>Эспрессо, альтернатива и выпечка — всё на свежем зерне текущей партии</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="menu-tabs">
+          <button class="menu-tab active" data-tab="espresso">Эспрессо</button>
+          <button class="menu-tab" data-tab="alternative">Альтернатива</button>
+          <button class="menu-tab" data-tab="desserts">Выпечка</button>
+        </div>
+
+        <div class="menu-panel active" id="espresso">
+          <div class="menu-grid">
+            <article class="menu-card">
+              <div>
+                <h3>Эспрессо</h3>
+                <p class="mono origin">ethiopia guji · 212°c</p>
+                <p class="note">Ягода, цветы, чистое послевкусие</p>
+              </div>
+              <span class="price">180 ₽</span>
+            </article>
+            <article class="menu-card">
+              <div>
+                <h3>Капучино</h3>
+                <p class="mono origin">colombia huila · 208°c</p>
+                <p class="note">Двойной шот, молоко 65°C, микропена</p>
+              </div>
+              <span class="price">260 ₽</span>
+            </article>
+            <article class="menu-card">
+              <div>
+                <h3>Флэт уайт</h3>
+                <p class="mono origin">brazil cerrado · 215°c</p>
+                <p class="note">Ристретто, бархатистое молоко</p>
+              </div>
+              <span class="price">280 ₽</span>
+            </article>
+            <article class="menu-card">
+              <div>
+                <h3>Раф ваниль</h3>
+                <p class="mono origin">blend obzhig · 218°c</p>
+                <p class="note">Сливки, ваниль, двойной шот</p>
+              </div>
+              <span class="price">320 ₽</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="menu-panel" id="alternative">
+          <div class="menu-grid">
+            <article class="menu-card">
+              <div>
+                <h3>V60</h3>
+                <p class="mono origin">kenya aa · 205°c</p>
+                <p class="note">Чёрная смородина, грейпфрут</p>
+              </div>
+              <span class="price">340 ₽</span>
+            </article>
+            <article class="menu-card">
+              <div>
+                <h3>Аэропресс</h3>
+                <p class="mono origin">guatemala antigua · 210°c</p>
+                <p class="note">Шоколад, карамель, округлое тело</p>
+              </div>
+              <span class="price">300 ₽</span>
+            </article>
+            <article class="menu-card">
+              <div>
+                <h3>Кемекс</h3>
+                <p class="mono origin">ethiopia yirgacheffe · 200°c</p>
+                <p class="note">Жасмин, лимон, чайная лёгкость</p>
+              </div>
+              <span class="price">360 ₽</span>
+            </article>
+            <article class="menu-card">
+              <div>
+                <h3>Колд брю</h3>
+                <p class="mono origin">blend obzhig · 212°c</p>
+                <p class="note">12 часов в холодной воде</p>
+              </div>
+              <span class="price">290 ₽</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="menu-panel" id="desserts">
+          <div class="menu-grid">
+            <article class="menu-card">
+              <div>
+                <h3>Круассан</h3>
+                <p class="mono origin">baked daily · 07:00</p>
+                <p class="note">Классика или миндальный</p>
+              </div>
+              <span class="price">220 ₽</span>
+            </article>
+            <article class="menu-card">
+              <div>
+                <h3>Брауни</h3>
+                <p class="mono origin">70% cacao · valrhona</p>
+                <p class="note">Влажный, с крупной солью</p>
+              </div>
+              <span class="price">250 ₽</span>
+            </article>
+            <article class="menu-card">
+              <div>
+                <h3>Чизкейк</h3>
+                <p class="mono origin">ny style</p>
+                <p class="note">Крем-чиз, ягодный соус</p>
+              </div>
+              <span class="price">320 ₽</span>
+            </article>
+            <article class="menu-card">
+              <div>
+                <h3>Печенье овсяное</h3>
+                <p class="mono origin">house recipe · 2 шт</p>
+                <p class="note">Овсянка, изюм, корица</p>
+              </div>
+              <span class="price">180 ₽</span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo"><span class="logo-mark">◉</span> ОБЖИГ</a>
+          <p class="mono">обжарочная мастерская · est. 2019</p>
+        </div>
+        <div class="footer-col">
+          <h4>Страницы</h4>
+          <a href="menu.html">Меню</a>
+          <a href="about.html">О нас</a>
+          <a href="visit.html">Визит</a>
+        </div>
+        <div class="footer-col">
+          <h4>Контакты</h4>
+          <a href="mailto:hello@obzhig.coffee">hello@obzhig.coffee</a>
+          <a href="visit.html">Патриаршие, 8</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="mono">© 2026 ОБЖИГ</p>
+        <p>Москва · specialty coffee</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
